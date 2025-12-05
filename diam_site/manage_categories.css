@@ -1,0 +1,105 @@
+.category-container {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 25px;
+  background-color: #e6f7ea; /* light green background */
+  border-radius: 12px;
+  border: 1px solid #4caf70; /* medium green border */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.category-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1b5e20; /* dark green text */
+  font-weight: 600;
+}
+
+.category-container form input,
+.category-container form textarea,
+.category-container form button {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #4caf70; /* medium green border */
+  font-size: 16px;
+  background-color: #e6f7ea; /* match input background */
+  color: #1b5e20; /* dark green text */
+}
+
+.category-container form input:focus,
+.category-container form textarea:focus {
+  outline: none;
+  border-color: #388e3c; /* main green focus */
+  box-shadow: 0 0 8px rgba(56,142,60,0.3);
+}
+
+.category-container form button {
+  background-color: #388e3c; /* main green button */
+  color: #e6f7ea; /* light text */
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.category-container form button:hover {
+  background-color: #2e7d32; /* darker green hover */
+}
+
+.category-container table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #e6f7ea;
+}
+
+.category-container table,
+.category-container th,
+.category-container td {
+  border: 1px solid #4caf70; /* same border */
+}
+
+.category-container th,
+.category-container td {
+  padding: 12px;
+  text-align: left;
+  color: #1b5e20; /* dark green text */
+  font-size: 15px;
+}
+
+.category-container tr:hover {
+  background-color: #d8f0d5; /* light hover effect */
+}
+
+.category-container a.edit-btn {
+  background-color: #388e3c; /* main green */
+  color: #e6f7ea; /* light text */
+  padding: 7px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.category-container a.edit-btn:hover {
+  background-color: #2e7d32; /* darker green hover */
+}
+
+.category-container a.delete-btn {
+  background-color: #d32f2f; /* red delete button stays */
+  color: #f0f7ff; /* white text */
+  padding: 7px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+  margin-left: 6px;
+}
+
+.category-container a.delete-btn:hover {
+  background-color: #b71c1c; /* darker red hover */
+}
